@@ -20,15 +20,15 @@ const days = [
     ['17:30','營地休息、洗澡與排污','回到 Te Anau 後先完成排污、補水與洗澡；晚餐在營地簡單煮，避免再開車。','camp food','30–45 分','',''],
     ['18:30','Te Ana-au 湖岸與 Māori 地名故事','安排短程湖岸散步，了解 Te Ana-au（洞穴之地）與 Ngāi Tahu 地名；若體力不足直接休息。','nature','45–60 分','https://www.google.com/maps/search/Lake+Te+Anau+waterfront','地圖']
   ],extras:{meal:'早餐：車上簡餐；午餐：自備或套裝餐盒；咖啡：Te Anau 出發前；晚餐：營地料理。',rain:'Milford 雨天通常仍值得去；若道路封閉或船班取消，改 Te Ana-au Glowworm Caves（另訂時段）＋湖岸步道。',note:'Milford 已訂 GetYourGuide GYG83W6Q2KML（2/1 10:15、5 位成人）；出發前再確認集合點與餐食。'}},
-  {id:'day-4',tab:'2/2',date:'02.02 Tue',title:'山湖公路到 Wānaka',route:'Te Anau → Wānaka',drive:'227 km · 約 3.5 小時',stay:'Hampshire Wānaka 有電營位（訂房中）',cost:'NZ$95–150／人',items:[
+  {id:'day-4',tab:'2/2',date:'02.02 Tue',title:'山湖公路到 Wānaka',route:'Te Anau → Wānaka',drive:'227 km · 約 3.5 小時',stay:'Tasman Wānaka 硬地有電營位（已訂）',cost:'NZ$95–150／人',items:[
     ['08:00','早餐｜Sandfly Cafe／營地','補滿油、水與咖啡；今天為全程最長的移動日。','food','60 分','https://www.google.com/maps/search/Sandfly+Cafe+Te+Anau','地圖'],
     ['09:15','Te Anau → Kingston','沿原路返回，Kingston 湖畔休息 20 分鐘。','transport nature','約 1 小時 45 分','https://www.google.com/maps/dir/Te+Anau/Kingston+New+Zealand','導航'],
     ['11:30','Kingston → Cromwell','繞過 Queenstown 外圍，經 Kawarau Gorge；在 Cromwell 吃午餐與補給。','transport food','約 1 小時 45 分','',''],
     ['14:30','Cromwell → Wānaka','走 SH6 抵達 Wānaka，不走較陡且彎多的 Crown Range。','transport','約 1 小時','https://www.google.com/maps/dir/Cromwell/Wanaka','導航'],
-    ['16:00','入住 Hampshire Holiday Park – Wānaka','Powered Sites 2 晚 NZ$340，訂房中：先付第一晚 NZ$170，餘款 NZ$170 於抵達前 14 天到期。營地走路可到湖邊與鎮上，安頓後步行到 That Wānaka Tree。','camp nature booking','1.5 小時','https://hampshireholidayparks.co.nz/wanaka','營地'],
+    ['16:00','入住 Tasman Holiday Parks – Wānaka','Powered Site – Sealed 2 晚 NZ$321 已付清（含手續費共扣 NZ$327.90），確認編號 #181470。走湖邊步道約 25–30 分鐘到鎮上，順路經過 That Wānaka Tree。','camp nature booking','1.5 小時','https://tasmanholidayparks.com/south-island/otago/wanaka/','營地'],
     ['18:30','晚餐｜Big Fig／營地','Big Fig 適合團體分享；尖峰可能排隊，營地料理作備案。','food','1–1.5 小時','https://www.google.com/maps/search/Big+Fig+Wanaka','地圖']
   ],extras:{meal:'早餐：Sandfly Cafe；午餐：Cromwell；咖啡：Cromwell；晚餐：Big Fig 或營地。',rain:'抵達後改 Puzzling World 或 Cinema Paradiso；營業時間出發前確認。',note:'露營車優先走 Cromwell／SH6；Crown Range 是否允許與天候均出發前確認。'}},
-  {id:'day-5',tab:'2/3',date:'02.03 Wed',title:'Wānaka 慢旅行',route:'Wānaka 周邊',drive:'約 40–70 km',stay:'Hampshire Wānaka 同一營地',cost:'NZ$75–140／人',items:[
+  {id:'day-5',tab:'2/3',date:'02.03 Wed',title:'Wānaka 慢旅行',route:'Wānaka 周邊',drive:'約 40–70 km',stay:'Tasman Wānaka 同一營地',cost:'NZ$75–140／人',items:[
     ['07:30','早餐｜Scroggin Coffee & Eatery','早起避開人潮；外帶步道午餐與咖啡。','food','60 分','https://www.google.com/maps/search/Scroggin+Wanaka','地圖'],
     ['09:00','Diamond Lake＋Rocky Mountain','依體力走 Lake Circuit 或上觀景點；完整往返約 3 小時。','nature','2–3.5 小時','https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/diamond-lake-conservation-area/','DOC'],
     ['13:00','湖畔午餐與休息','返回 Wānaka，選 Federal Diner 或湖邊野餐。','food','1.5 小時','https://www.google.com/maps/search/Federal+Diner+Wanaka','地圖'],

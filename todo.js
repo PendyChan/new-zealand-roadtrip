@@ -9,7 +9,7 @@ const todos = [
   {id:'te-anau-campsite',title:'Te Anau 營地已訂：Tasman Powered Hard Sites',category:'已確認',priority:'done',due:'已完成',note:'確認編號 #247522，1/31–2/2，NZ$232，訂金已付，餘款 NZ$121 抵達前 72 小時前付清；車牌取車後更新。',done:true},
   {id:'milford-tour',title:'Milford 一日遊已訂（GetYourGuide）',category:'已確認',priority:'done',due:'已完成',note:'GYG83W6Q2KML，2/1 10:15 Te Anau 出發，5 位成人，約 7.5 小時；出發前確認集合點。',done:true},
   {id:'milford-transfer',title:'確認露營地到 RealNZ Te Anau 集合點（85 Lakefront Drive）的交通',category:'交通',priority:'high',due:'訂 Milford 後',note:'RealNZ 通常不提供住宿接送；從 Tasman 可步行，從 Lakeview 建議計程車或事先約接駁。'},
-  {id:'wanaka-campsite',title:'完成 Hampshire Wānaka 訂房（2 晚）',category:'住宿',priority:'high',due:'儘早處理',note:'2/2–2/4 Powered Sites NZ$340；先付 NZ$170，餘款 1/19 前到期。完成後把確認編號記回行程頁。'},
+  {id:'wanaka-campsite',title:'Tasman Wānaka 已訂（2 晚）',category:'已確認',priority:'done',due:'已完成',note:'2/2–2/4 Powered Site – Sealed，確認編號 #181470，NZ$321 已付清（含手續費共 NZ$327.90）。Guest Agreement 2027-01-26 起可簽。',done:true},
   {id:'pukaki-campsite',title:'預訂 Twizel／Glentanner powered site（2/4 一晚）',category:'住宿',priority:'medium',due:'儘早處理',note:'2/4 住一晚；Twizel 較便宜，Glentanner 離 Aoraki 較近，尚未決定。'},
   {id:'christchurch-stay',title:'預訂 Christchurch 還車前後住宿（2/4–2/8）',category:'住宿',priority:'medium',due:'儘早處理',note:'2/6 16:00 還車後不再住車；建議 2/6–2/8 住機場或市區交通方便處。'},
   {id:'flights',title:'確認國際／國內航班、行李額度與護照英文姓名',category:'機票',priority:'high',due:'訂票後',note:'特別確認 2/8 22:35 Brisbane 離境，以及紐西蘭→Brisbane 的銜接航班。'},
