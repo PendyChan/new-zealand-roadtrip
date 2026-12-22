@@ -1,34 +1,35 @@
 const days = [
-  {id:'day-1',tab:'1/30',date:'01.30 Fri',title:'抵達 Queenstown',route:'機場 → 飯店',drive:'約 20 分',stay:'Queenstown 飯店',cost:'NZ$140–220／人',items:[
+  {id:'day-1',tab:'1/30',date:'01.30 Sat',title:'抵達 Queenstown',route:'機場 → 飯店',drive:'約 20 分',stay:'Queenstown 飯店',cost:'NZ$140–220／人',items:[
     ['18:45','抵達 Queenstown Airport','入境、領行李後搭機場接駁或計程車前往飯店。今晚不取露營車，避免疲勞駕駛。','transport','45–90 分','https://www.queenstownairport.co.nz/transport/','機場交通'],
+    ['下午','Kiwi Park 看 Kiwi（視航班而定）','鎮上纜車站下方，步行 5–10 分鐘；夏天開到 18:30、最後入場 17:45，看 Kiwi 場次到 17:00，逛完約 1.5–2 小時。若航班 18:45 才抵達就來不及，需改訂更早抵達的航班或取消此項。成人票約 NZ$64–68，尚未購票。','nature booking','1.5–2 小時','https://kiwibird.co.nz/','Kiwi Park'],
     ['20:30','晚餐｜Queenstown 市區','抵達較晚，選步行可達且不用排隊太久的餐廳；Fergbaker 可作快速備案。','food','60 分','https://www.google.com/maps/search/restaurants+open+late+Queenstown','附近餐廳'],
     ['21:45','分工與行李整理','確認主要與替補駕駛、導航方式；五人行李改用軟袋並分配車內收納位置。','prep','30 分','','']
-  ],extras:{meal:'早餐：飛機／轉機地；午餐：依航班；晚餐：Fergbaker 或市區餐廳（出發前確認）。',rain:'本日皆為室內與移動，不受天候影響。',note:'住宿須有延遲入住方式；租車公司接送範圍與隔日營業時間出發前確認。'}},
-  {id:'day-2',tab:'1/31',date:'01.31 Sat',title:'取車，前往 Te Anau',route:'Queenstown → Te Anau',drive:'171 km · 約 2 小時 15 分',stay:'Te Anau 有供電營位',cost:'NZ$130–210／人',items:[
+  ],extras:{meal:'早餐：飛機／轉機地；午餐：依航班；晚餐：Fergbaker 或市區餐廳（出發前確認）。',rain:'本日皆為室內與移動，不受天候影響。',note:'Kiwi Park 需航班提早抵達才排得進去（最後入場 17:45）；住宿須有延遲入住方式，租車接送與隔日營業時間出發前確認。'}},
+  {id:'day-2',tab:'1/31',date:'01.31 Sun',title:'取車，前往 Te Anau',route:'Queenstown → Te Anau',drive:'171 km · 約 2 小時 15 分',stay:'Tasman Te Anau 硬地有電營位（已訂）',cost:'NZ$130–210／人',items:[
     ['08:00','早餐｜Bespoke Kitchen／飯店','吃飽再取車；大型行李留在飯店至接送時間。','food','60 分','https://www.google.com/maps/search/Bespoke+Kitchen+Queenstown','地圖'],
     ['09:30','Frankton 取 6-berth 露營車','五人共用一台；逐一試坐安全帶、確認三組床鋪尺寸、承重及全部行李能收納，再完成車況錄影與保險。','booking transport','2–3 小時','https://www.google.com/maps/search/6+berth+campervan+rental+Queenstown+Airport','租車點'],
     ['12:30','採購｜Frankton 超市','採買兩天早餐、行車零食、飲水與晚餐。五人共用冰箱空間有限，避免一次買滿六天。','food','60–75 分','https://www.google.com/maps/search/supermarket+Frankton+Queenstown','超市'],
     ['14:00','Queenstown → Te Anau','走 SH6、SH97、SH94；Kingston 或 Five Rivers 短休，不繞回 Queenstown。','transport nature','2 小時 15 分＋休息','https://www.google.com/maps/dir/Queenstown/Te+Anau','導航'],
-    ['17:00','入住 Te Anau 營地','接電、補水並確認隔日 Milford 接駁上車點。','camp booking','45 分','https://www.google.com/maps/search/Te+Anau+Lakeview+Holiday+Park','營地'],
+    ['17:00','入住 Tasman Holiday Parks – Te Anau','已訂 Powered Hard Sites，確認編號 #247522，2 晚 NZ$232，訂金 NZ$113.39 已付，餘款 NZ$121 抵達前 72 小時前付清。接電、補水，確認隔日 Milford 集合點；車牌取車後再更新，Guest Agreement 2027/1/1 起可簽。','camp booking','45 分','https://book.tasmanholidayparks.com/te-anau/','營地'],
     ['18:30','湖畔晚餐與散步','營地料理；或 Redcliff Restaurant。日落後氣溫下降，備保暖層。','food nature','1.5–2 小時','https://www.google.com/maps/search/Redcliff+Restaurant+Te+Anau','餐廳']
   ],extras:{meal:'早餐：Bespoke Kitchen；午餐：超市熟食／Kingston；咖啡：Frankton；晚餐：營地料理或 Redcliff。',rain:'雨大時取消湖畔散步，改參觀 Te Anau Glowworm Caves；船班需預約。',note:'租車門市時間、機場接送與車款設備出發前確認。'}},
-  {id:'day-3',tab:'2/1',date:'02.01 Sun',title:'Milford Sound 峽灣日',route:'Te Anau ↔ Milford',drive:'改搭巴士 · 一日約 8–10 小時',stay:'Te Anau 同一營地',cost:'NZ$270–350／人',items:[
-    ['06:30','簡單早餐與接駁報到','依業者指定時間提早 15 分鐘抵達；RealNZ 常用集合點為 85 Lakefront Drive，其他業者須依確認信為準。攜帶防水外套、飲水與暈船藥。','food booking','30–45 分','https://www.realnz.com/en/experiences/day-cruises/milford-sound-day-trip-from-te-anau/','RealNZ 預訂'],
-    ['07:15','Te Anau → Milford Scenic Road（巴士）','由專業司機行駛，沿途依天候停 Eglinton Valley、Mirror Lakes 等；比較 RealNZ 與 Southern Discoveries 的車型、停靠與取消條款。','nature transport booking','約 3 小時含停靠','https://www.google.com/maps/dir/Te+Anau/Milford+Sound','路線'],
-    ['10:45','Milford Sound 遊船','近看峭壁、瀑布與海豹；甲板風大，手機與相機注意防水。確認船班、集合時間、餐盒與取消政策。','nature booking','約 2 小時','https://www.milford-sound.co.nz/','活動資訊','assets/milford.jpg'],
-    ['13:00','午餐與回程','多數套裝為自備午餐或可加購餐盒；回程在 Te Anau 前休息，預留道路延誤緩衝。','food transport','3–4 小時','',''],
+  {id:'day-3',tab:'2/1',date:'02.01 Mon',title:'Milford Sound 峽灣日',route:'Te Anau ↔ Milford',drive:'已訂 GetYourGuide 巴士＋遊船 · 10:15 出發，約 7.5 小時',stay:'Te Anau 同一營地',cost:'NZ$270–350／人',items:[
+    ['09:30','簡單早餐與集合準備','已訂 GetYourGuide GYG83W6Q2KML，5 位成人，10:15 從 Te Anau 出發。集合點依確認信為準，提早抵達；攜帶防水外套、飲水與暈船藥。','food booking','30–45 分','',''],
+    ['10:15','Te Anau → Milford（玻璃車頂巴士）','已訂行程，沿途依天候停靠景點；露營車停在營地，不自行駕駛 Milford Road。','nature transport booking','約 2–3 小時含停靠','https://www.google.com/maps/dir/Te+Anau/Milford+Sound','路線'],
+    ['下午','Milford Sound 遊船','近看峭壁、瀑布與海豹；甲板風大，手機與相機注意防水。餐食依訂單內容為準。','nature booking','約 2 小時','https://www.milford-sound.co.nz/','活動資訊','assets/milford.jpg'],
+    ['傍晚','回程 Te Anau','全程約 7.5 小時，預計傍晚回到 Te Anau；實際時間依業者當日安排。','transport','—','',''],
     ['17:30','營地休息、洗澡與排污','回到 Te Anau 後先完成排污、補水與洗澡；晚餐在營地簡單煮，避免再開車。','camp food','30–45 分','',''],
     ['18:30','Te Ana-au 湖岸與 Māori 地名故事','安排短程湖岸散步，了解 Te Ana-au（洞穴之地）與 Ngāi Tahu 地名；若體力不足直接休息。','nature','45–60 分','https://www.google.com/maps/search/Lake+Te+Anau+waterfront','地圖']
-  ],extras:{meal:'早餐：車上簡餐；午餐：自備或套裝餐盒；咖啡：Te Anau 出發前；晚餐：營地料理。',rain:'Milford 雨天通常仍值得去；若道路封閉或船班取消，改 Te Ana-au Glowworm Caves（另訂時段）＋湖岸步道。',note:'巴士集合點、遊船、餐食、取消條款與 2027 價格必須預約並出發前確認；可比較 RealNZ 與 Southern Discoveries。'}},
-  {id:'day-4',tab:'2/2',date:'02.02 Mon',title:'山湖公路到 Wānaka',route:'Te Anau → Wānaka',drive:'227 km · 約 3.5 小時',stay:'Wānaka 有供電營位',cost:'NZ$95–150／人',items:[
+  ],extras:{meal:'早餐：車上簡餐；午餐：自備或套裝餐盒；咖啡：Te Anau 出發前；晚餐：營地料理。',rain:'Milford 雨天通常仍值得去；若道路封閉或船班取消，改 Te Ana-au Glowworm Caves（另訂時段）＋湖岸步道。',note:'Milford 已訂 GetYourGuide GYG83W6Q2KML（2/1 10:15、5 位成人）；出發前再確認集合點與餐食。'}},
+  {id:'day-4',tab:'2/2',date:'02.02 Tue',title:'山湖公路到 Wānaka',route:'Te Anau → Wānaka',drive:'227 km · 約 3.5 小時',stay:'Hampshire Wānaka 有電營位（訂房中）',cost:'NZ$95–150／人',items:[
     ['08:00','早餐｜Sandfly Cafe／營地','補滿油、水與咖啡；今天為全程最長的移動日。','food','60 分','https://www.google.com/maps/search/Sandfly+Cafe+Te+Anau','地圖'],
     ['09:15','Te Anau → Kingston','沿原路返回，Kingston 湖畔休息 20 分鐘。','transport nature','約 1 小時 45 分','https://www.google.com/maps/dir/Te+Anau/Kingston+New+Zealand','導航'],
     ['11:30','Kingston → Cromwell','繞過 Queenstown 外圍，經 Kawarau Gorge；在 Cromwell 吃午餐與補給。','transport food','約 1 小時 45 分','',''],
     ['14:30','Cromwell → Wānaka','走 SH6 抵達 Wānaka，不走較陡且彎多的 Crown Range。','transport','約 1 小時','https://www.google.com/maps/dir/Cromwell/Wanaka','導航'],
-    ['16:00','營地入住＋湖岸','安頓後步行到湖邊與 That Wānaka Tree；不追趕夕陽。','camp nature','1.5 小時','https://www.google.com/maps/search/Wanaka+TOP+10+Holiday+Park','營地'],
+    ['16:00','入住 Hampshire Holiday Park – Wānaka','Powered Sites 2 晚 NZ$340，訂房中：先付第一晚 NZ$170，餘款 NZ$170 於抵達前 14 天到期。營地走路可到湖邊與鎮上，安頓後步行到 That Wānaka Tree。','camp nature booking','1.5 小時','https://hampshireholidayparks.co.nz/wanaka','營地'],
     ['18:30','晚餐｜Big Fig／營地','Big Fig 適合團體分享；尖峰可能排隊，營地料理作備案。','food','1–1.5 小時','https://www.google.com/maps/search/Big+Fig+Wanaka','地圖']
   ],extras:{meal:'早餐：Sandfly Cafe；午餐：Cromwell；咖啡：Cromwell；晚餐：Big Fig 或營地。',rain:'抵達後改 Puzzling World 或 Cinema Paradiso；營業時間出發前確認。',note:'露營車優先走 Cromwell／SH6；Crown Range 是否允許與天候均出發前確認。'}},
-  {id:'day-5',tab:'2/3',date:'02.03 Tue',title:'Wānaka 慢旅行',route:'Wānaka 周邊',drive:'約 40–70 km',stay:'Wānaka 同一營地',cost:'NZ$75–140／人',items:[
+  {id:'day-5',tab:'2/3',date:'02.03 Wed',title:'Wānaka 慢旅行',route:'Wānaka 周邊',drive:'約 40–70 km',stay:'Hampshire Wānaka 同一營地',cost:'NZ$75–140／人',items:[
     ['07:30','早餐｜Scroggin Coffee & Eatery','早起避開人潮；外帶步道午餐與咖啡。','food','60 分','https://www.google.com/maps/search/Scroggin+Wanaka','地圖'],
     ['09:00','Diamond Lake＋Rocky Mountain','依體力走 Lake Circuit 或上觀景點；完整往返約 3 小時。','nature','2–3.5 小時','https://www.doc.govt.nz/parks-and-recreation/places-to-go/otago/places/wanaka-area/things-to-do/diamond-lake-conservation-area/','DOC'],
     ['13:00','湖畔午餐與休息','返回 Wānaka，選 Federal Diner 或湖邊野餐。','food','1.5 小時','https://www.google.com/maps/search/Federal+Diner+Wanaka','地圖'],
@@ -36,7 +37,7 @@ const days = [
     ['18:30','晚餐｜Kika／營地','Kika 適合分享但需預約；省預算則營地料理。','food booking','1.5–2 小時','https://www.google.com/maps/search/Kika+Wanaka','地圖'],
     ['21:00','觀星與早休','離開強光區，但勿把車停在私人地或禁止過夜處。','nature','30–60 分','','']
   ],extras:{meal:'早餐：Scroggin；午餐：Federal Diner／野餐；咖啡：Ritual Espresso；晚餐：Kika。',rain:'Puzzling World＋Cinema Paradiso＋咖啡店巡禮；若短暫陣雨，改 Waterfall Creek 平坦湖岸步道。',note:'步道、租借、水上活動與餐廳皆依天候／營業時間出發前確認。'}},
-  {id:'day-6',tab:'2/4',date:'02.04 Wed',title:'穿越 Lindis Pass 到 Pukaki',route:'Wānaka → Lake Pukaki → Glentanner',drive:'約 200 km · 2.5–3 小時',stay:'Glentanner 有供電營位',cost:'NZ$90–150／人',items:[
+  {id:'day-6',tab:'2/4',date:'02.04 Thu',title:'穿越 Lindis Pass 到 Pukaki',route:'Wānaka → Lake Pukaki → Glentanner',drive:'約 200 km · 2.5–3 小時',stay:'Glentanner 有供電營位',cost:'NZ$90–150／人',items:[
     ['08:00','早餐與離營','營地早餐；在 Wānaka 補油，確認 SH8 與 SH80 路況。','food camp','60 分','',''],
     ['09:00','Wānaka → Lindis Pass','沿 SH8A／SH8 前進；Lindis Pass 觀景區短停，不在彎道臨停。','transport nature','約 1 小時 45 分','https://www.google.com/maps/dir/Wanaka/Lindis+Pass','導航'],
     ['11:15','Twizel 午餐與大採購','Poppies Cafe 或鎮區用餐；買足兩晚食材，山區選擇有限。','food','1.5 小時','https://www.google.com/maps/search/cafe+Twizel','附近餐廳'],
@@ -44,7 +45,7 @@ const days = [
     ['14:15','SH80 沿湖公路','一路向 Aoraki 前進；Peter’s Lookout 是主要停靠點，勿跨越道路拍照。','nature transport','1–1.5 小時含停靠','https://www.google.com/maps/search/Peters+Lookout+Lake+Pukaki','地圖'],
     ['16:00','入住 Glentanner','接電、固定戶外物品；晚間看山色與星空。','camp booking nature','餘下傍晚','https://www.google.com/maps/search/Glentanner+Park+Centre','營地']
   ],extras:{meal:'早餐：營地；午餐：Twizel；咖啡：Twizel；晚餐：Glentanner 營地料理。',rain:'低雲遮山時先在 Twizel 放慢節奏；Lake Pukaki 顏色仍可見。抵達後改 Sir Edmund Hillary Alpine Centre。',note:'Glentanner 餐飲與商店選擇有限；先在 Twizel 完成補給。'}},
-  {id:'day-7',tab:'2/5',date:'02.05 Thu',title:'Aoraki 健行，夜宿 Tekapo',route:'Glentanner → Aoraki → Tekapo',drive:'約 145 km · 2 小時',stay:'Lake Tekapo 有供電營位',cost:'NZ$75–145／人',items:[
+  {id:'day-7',tab:'2/5',date:'02.05 Fri',title:'Aoraki 健行，夜宿 Tekapo',route:'Glentanner → Aoraki → Tekapo',drive:'約 145 km · 2 小時',stay:'Lake Tekapo 有供電營位',cost:'NZ$75–145／人',items:[
     ['06:30','查看山區預報與步道警示','以 DOC、MetService 與現場公告決定路線，不只看手機一般天氣 App。','rain prep','15 分','https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/','DOC'],
     ['07:00','營地早餐','準備飲水、午餐、防曬、防風防水層。','food','45 分','',''],
     ['08:15','Hooker Valley／替代步道','若全線開放且條件合適，安排 3–4 小時；否則走 Kea Point＋Tasman Glacier View。','nature rain','3–4 小時','https://www.doc.govt.nz/hooker-valley-track','步道狀況'],
@@ -53,7 +54,7 @@ const days = [
     ['16:00','入住 Tekapo 營地','接電後走 Lake Tekapo 湖岸與善牧羊人教堂外圍；尊重教堂活動與拍攝規則。','camp nature booking','1.5–2 小時','https://www.google.com/maps/search/Lakes+Edge+Holiday+Park+Lake+Tekapo','營地'],
     ['19:00','營地晚餐與暗空觀星','整理隔日還車物品；晴朗時直接在合法步行範圍觀星，不摸黑臨停公路。','food nature','2–3 小時','https://www.darkskyproject.co.nz/','付費團選項']
   ],extras:{meal:'早餐：Glentanner；午餐：自備或 Hermitage；咖啡：Aoraki Village；晚餐：Tekapo 營地。',rain:'Sir Edmund Hillary Alpine Centre＋Aoraki Visitor Centre；下午照常前往 Tekapo，晚間改 Tekapo Springs。',note:'Hooker Valley 可能局部封閉或改道；Tekapo 營位與夜間活動出發前確認。'}},
-  {id:'day-8',tab:'2/6',date:'02.06 Fri',title:'Tekapo 到 Christchurch 還車',route:'Lake Tekapo → Christchurch',drive:'約 227 km · 3 小時',stay:'Christchurch 飯店',cost:'NZ$155–250／人',items:[
+  {id:'day-8',tab:'2/6',date:'02.06 Sat',title:'Tekapo 到 Christchurch 還車',route:'Lake Tekapo → Christchurch',drive:'約 227 km · 3 小時',stay:'Christchurch 飯店',cost:'NZ$155–250／人',items:[
     ['07:00','早餐、排污與離營','完成灰水／黑水處理及車內清潔，五人行李先裝妥。','camp prep','1 小時','',''],
     ['08:00','Lake Tekapo 湖畔晨光','善牧羊人教堂、湖岸步道短停；不安排 Mt John，以免延誤還車。','nature','45–60 分','https://www.google.com/maps/search/Church+of+the+Good+Shepherd+Lake+Tekapo','地圖'],
     ['09:15','Tekapo → Geraldine','走 SH8，於 Fairlie 或 Geraldine 休息與咖啡。','transport food','約 1 小時 40 分','https://www.google.com/maps/dir/Lake+Tekapo/Geraldine+New+Zealand','導航'],
@@ -62,16 +63,16 @@ const days = [
     ['14:15','Christchurch 還露營車','完成異地還車驗車、卸下五人行李；保留交車照片與單據。','booking transport','1–2 小時','https://www.google.com/maps/search/campervan+rental+Christchurch+Airport','還車點'],
     ['17:00','飯店入住與市區晚餐','優先選 Christchurch Airport、Mia 或 CBD 近機場交通的飯店；確認 5 人房型、停車、寄放行李與隔日機場接送，再前往 Riverside Market／Avon River 周邊。','food booking','2–3 小時','https://www.google.com/maps/search/Christchurch+Airport+hotel','住宿與晚餐']
   ],extras:{meal:'早餐：營地；咖啡／午餐：Geraldine；晚餐：Riverside Market 或飯店附近。',rain:'湖邊取消，直接前往 Christchurch；下午改 International Antarctic Centre 或 Canterbury Museum 臨時館。',note:'Christchurch 還車門市截止時間、清潔規範、接駁與飯店入住出發前確認。'}},
-  {id:'day-9',tab:'2/7',date:'02.07 Sat',title:'飛往 Brisbane',route:'Christchurch → Brisbane',drive:'國際直飛',stay:'Brisbane 飯店',cost:'NZ$220–500／人＋機票',items:[
+  {id:'day-9',tab:'2/7',date:'02.07 Sun',title:'飛往 Brisbane',route:'Christchurch → Brisbane',drive:'國際直飛',stay:'Brisbane 飯店',cost:'NZ$220–500／人＋機票',items:[
     ['依航班','提早 3 小時到 Christchurch Airport','國際航班、托運行李與澳洲入境資料提前完成。','transport booking','3 小時','https://www.christchurchairport.co.nz/','機場'],
     ['依航班','Christchurch → Brisbane','建議安排 2/7 下午前抵達 Brisbane 的直飛航班；航班尚未預訂，請確認行李額度、出發航廈與取消／改票條款。','transport booking','約 3 小時 50 分','https://www.airnewzealand.co.nz/flights/en-nz/flights-from-christchurch-to-brisbane','航班資訊'],
     ['抵達後','入住 Brisbane 機場交通便利區域','只住一晚，不排遠程活動；使用 Airtrain 或計程車。','transport','1–2 小時','https://www.bne.com.au/passenger/to-and-from','機場交通'],
     ['晚上','South Bank 河岸晚餐','依抵達時間散步；若航班延誤，直接飯店休息。','food','1.5–2 小時','https://www.google.com/maps/search/restaurants+South+Bank+Brisbane','附近餐廳']
   ],extras:{meal:'早餐：Christchurch；午餐：依航班；晚餐：South Bank／飯店附近。',rain:'Queensland Museum／Gallery of Modern Art；營業時間出發前確認。',note:'2/7 Christchurch → Brisbane 航班尚未預訂；確認班次、行李額度、機場報到截止時間與 2/8 22:35 國際航班的轉機緩衝。'}},
-  {id:'day-10',tab:'2/8',date:'02.08 Sun',title:'Brisbane 緩衝日與返程',route:'Brisbane 市區 → BNE',drive:'約 30–45 分',stay:'22:35 離境',cost:'A$90–180／人',items:[
+  {id:'day-10',tab:'2/8',date:'02.08 Mon',title:'Brisbane 緩衝日與返程',route:'Brisbane 市區 → BNE',drive:'約 30–45 分',stay:'22:35 離境',cost:'A$90–180／人',items:[
     ['08:30','早餐｜Brisbane CBD／South Bank','退房後寄放行李；不安排離市區太遠的景點。','food','1 小時','',''],
-    ['10:00','South Bank＋City Botanic Gardens','步行為主，依高溫調整節奏。','nature','2–3 小時','https://www.google.com/maps/search/South+Bank+Parklands+Brisbane','地圖'],
-    ['13:00','午餐與室內備案','高溫或下雨時改 Queensland Museum／GOMA。','food rain','2–3 小時','https://www.qagoma.qld.gov.au/','GOMA'],
+    ['09:30','Lone Pine Koala Sanctuary 看無尾熊','成人票 A$63，含餵袋鼠與各項秀；近距離拍照 Koala Moments 另加 A$35。注意：2024/7 起不能抱無尾熊，只能在旁邊拍照。園區 9:00–17:00，離市區約 12 公里，抓 3–4 小時。尚未購票。','nature booking','3–4 小時','https://lonepinekoalasanctuary.com/','Lone Pine'],
+    ['14:00','回市區午餐與室內備案','高溫或下雨時改 Queensland Museum／GOMA，或 South Bank 散步。','food rain','2–3 小時','https://www.qagoma.qld.gov.au/','GOMA'],
     ['17:30','取行李、前往機場','22:35 起飛，建議最晚 19:00–19:30 抵達國際航廈。','transport booking','30–45 分','https://www.bne.com.au/passenger/to-and-from','機場交通'],
     ['22:35','離開 Brisbane','確認行李直掛、退稅與登機門資訊。','transport','—','','']
   ],extras:{meal:'早餐：South Bank；午餐：市區；晚餐：機場。',rain:'GOMA、Queensland Museum、Queensland Art Gallery。',note:'寄放行李、博物館營業時間、Airtrain 班次與航空公司報到截止時間出發前確認。'}}
