@@ -23,7 +23,6 @@ const todos = [
   {id:'biosecurity',title:'清潔登山鞋、檢查食品與戶外用品並準備申報',category:'入境',priority:'high',due:'行李打包時',note:'紐西蘭生物安全嚴格；泥土、種子、肉類、蜂蜜與未申報物品可能被攔查。',link:'https://www.mpi.govt.nz/travel-and-recreation/arriving-in-new-zealand/'},
   {id:'road-check',title:'出發前 48 小時確認天氣、山路與 Milford Road 狀況',category:'安全',priority:'high',due:'各段出發前 48 小時',note:'確認大雨、雪、結冰、封路與巴士是否正常；不要為趕路冒險。',link:'https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/places/milford-sound-piopiotahi/'},
   {id:'packing',title:'完成行李與露營車用品清單',category:'行李',priority:'medium',due:'出發前一週',note:'保暖防水外套、健行鞋、頭燈、快乾衣、行動電源、耳塞、盥洗用品、個人藥物。'},
-  {id:'kiwi-park',title:'Kiwi Park 門票（1/30 下午，視航班）',category:'活動',priority:'medium',due:'航班確定後',note:'最後入場 17:45；若 18:45 才抵達 Queenstown 就排不進去，需更早航班。成人約 NZ$64–68，尚未購票。',link:'https://kiwibird.co.nz/'},
   {id:'lone-pine',title:'Lone Pine 無尾熊門票（2/8 白天）',category:'活動',priority:'medium',due:'出發前',note:'成人 A$63，Koala Moments 另加 A$35；不能抱無尾熊，只能旁邊拍照。尚未購票。',link:'https://lonepinekoalasanctuary.com/'},
   {id:'booked-vehicle',title:'露營車已完成預訂：Maui River 6 Berth',category:'已確認',priority:'done',due:'已完成',note:'訂單與取還車地點已確認。',done:true},
   {id:'route',title:'核心路線與必訪地點已確認：Wanaka／Pukaki／Milford',category:'已確認',priority:'done',due:'已完成',note:'Milford 改為 Te Anau 出發的 coach＋cruise，不自行駕駛露營車。',done:true},

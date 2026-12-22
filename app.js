@@ -1,10 +1,9 @@
 const days = [
   {id:'day-1',tab:'1/30',date:'01.30 Sat',title:'抵達 Queenstown',route:'機場 → 飯店',drive:'約 20 分',stay:'Queenstown 飯店',cost:'NZ$140–220／人',items:[
     ['18:45','抵達 Queenstown Airport','入境、領行李後搭機場接駁或計程車前往飯店。今晚不取露營車，避免疲勞駕駛。','transport','45–90 分','https://www.queenstownairport.co.nz/transport/','機場交通'],
-    ['下午','Kiwi Park 看 Kiwi（視航班而定）','鎮上纜車站下方，步行 5–10 分鐘；夏天開到 18:30、最後入場 17:45，看 Kiwi 場次到 17:00，逛完約 1.5–2 小時。若航班 18:45 才抵達就來不及，需改訂更早抵達的航班或取消此項。成人票約 NZ$64–68，尚未購票。','nature booking','1.5–2 小時','https://kiwibird.co.nz/','Kiwi Park'],
     ['20:30','晚餐｜Queenstown 市區','抵達較晚，選步行可達且不用排隊太久的餐廳；Fergbaker 可作快速備案。','food','60 分','https://www.google.com/maps/search/restaurants+open+late+Queenstown','附近餐廳'],
     ['21:45','分工與行李整理','確認主要與替補駕駛、導航方式；五人行李改用軟袋並分配車內收納位置。','prep','30 分','','']
-  ],extras:{meal:'早餐：飛機／轉機地；午餐：依航班；晚餐：Fergbaker 或市區餐廳（出發前確認）。',rain:'本日皆為室內與移動，不受天候影響。',note:'Kiwi Park 需航班提早抵達才排得進去（最後入場 17:45）；住宿須有延遲入住方式，租車接送與隔日營業時間出發前確認。'}},
+  ],extras:{meal:'早餐：飛機／轉機地；午餐：依航班；晚餐：Fergbaker 或市區餐廳（出發前確認）。',rain:'本日皆為室內與移動，不受天候影響。',note:'18:45 抵達，Kiwi Park 來不及，已取消；住宿須有延遲入住方式，租車接送與隔日營業時間出發前確認。'}},
   {id:'day-2',tab:'1/31',date:'01.31 Sun',title:'取車，前往 Te Anau',route:'Queenstown → Te Anau',drive:'171 km · 約 2 小時 15 分',stay:'Tasman Te Anau 硬地有電營位（已訂）',cost:'NZ$130–210／人',items:[
     ['08:00','早餐｜Bespoke Kitchen／飯店','吃飽再取車；大型行李留在飯店至接送時間。','food','60 分','https://www.google.com/maps/search/Bespoke+Kitchen+Queenstown','地圖'],
     ['09:30','Frankton 取 6-berth 露營車','五人共用一台；逐一試坐安全帶、確認三組床鋪尺寸、承重及全部行李能收納，再完成車況錄影與保險。','booking transport','2–3 小時','https://www.google.com/maps/search/6+berth+campervan+rental+Queenstown+Airport','租車點'],
