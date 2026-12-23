@@ -47,8 +47,9 @@ const days = [
   {id:'day-7',tab:'2/5',date:'02.05 Fri',title:'Aoraki 健行，夜宿 Tekapo',route:'Glentanner → Aoraki → Tekapo',drive:'約 145 km · 2 小時',stay:'Lake Tekapo 有供電營位',cost:'NZ$75–145／人',items:[
     ['06:30','查看山區預報與步道警示','以 DOC、MetService 與現場公告決定路線，不只看手機一般天氣 App。','rain prep','15 分','https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/','DOC'],
     ['07:00','營地早餐','準備飲水、午餐、防曬、防風防水層。','food','45 分','',''],
-    ['08:15','Hooker Valley／替代步道','若全線開放且條件合適，安排 3–4 小時；否則走 Kea Point＋Tasman Glacier View。','nature rain','3–4 小時','https://www.doc.govt.nz/hooker-valley-track','步道狀況'],
-    ['12:30','Aoraki Village 午餐','Hermitage 餐飲或自備野餐；尖峰時段選擇有限。','food','1–1.5 小時','https://www.google.com/maps/search/restaurants+Aoraki+Mount+Cook+Village','附近餐飲'],
+    ['08:15','Hooker Valley Track','9 點前抵達 White Horse Hill 停車場（付費停車 NZ$2.50／30 分鐘、上限 NZ$25／天，刷卡；旺季車位緊張）。來回約 3 小時，過三座吊橋到 Hooker Lake；Kea Point（來回約 1 小時）看體力再加。','nature rain','3 小時','https://www.doc.govt.nz/hooker-valley-track','步道狀況'],
+    ['12:00','Tasman Glacier View Track','開車約 10 分鐘到 Tasman Valley 停車場，爬 300 多階到觀景台俯瞰 Tasman Lake 冰山，來回約 30 分鐘。','nature','45 分','https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/aoraki-mount-cook-national-park/things-to-do/tracks/tasman-glacier-view-track/','步道資訊'],
+    ['13:00','Aoraki Village 午餐','Hermitage 餐飲或自備野餐；尖峰時段選擇有限。','food','1 小時','https://www.google.com/maps/search/restaurants+Aoraki+Mount+Cook+Village','附近餐飲'],
     ['14:15','Aoraki → Lake Tekapo','沿 SH80 返回 Lake Pukaki，再接 SH8 前往 Tekapo；途中只安排短停。','transport nature','約 1 小時 20 分','https://www.google.com/maps/dir/Aoraki+Mount+Cook/Lake+Tekapo','導航'],
     ['16:00','入住 Tekapo 營地','接電後走 Lake Tekapo 湖岸與善牧羊人教堂外圍；尊重教堂活動與拍攝規則。','camp nature booking','1.5–2 小時','https://www.google.com/maps/search/Lakes+Edge+Holiday+Park+Lake+Tekapo','營地'],
     ['19:00','營地晚餐與暗空觀星','整理隔日還車物品；晴朗時直接在合法步行範圍觀星，不摸黑臨停公路。','food nature','2–3 小時','https://www.darkskyproject.co.nz/','付費團選項']
